@@ -4,9 +4,32 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>RPS</title>
-        <script src="script.js"></script>
+        <link rel="stylesheet" href="styles.css">
+        
     </head>
     <body>
-        <p>Rock, paper and scissors</p>
+        <h1>Rock - Paper - Scissors</h1>
+
+        <div class="choices">
+            <button onclick="playGame('rock')">&#x1F44A</button>
+            <button onclick="playGame('paper')">&#x270B</button>
+            <button onclick="playGame('scissors')">&#x270C</button>
+        </div>
+
+        <div id="playerDisplay">PLAYER: </div>
+        <div id="computerDisplay">COMPUTER: </div>
+        <div id="resultDisplay"></div>
+
+        <div class="scoreDisplay">Player Score:
+            <span id="playerScoreDisplay">0</span>
+        </div>
+
+        <div class="scoreDisplay">Computer Score:
+            <span id="computerScoreDisplay">0</span>
+        </div>
+
+        <div id="finalResult"></div>
+
+        <script src="script.js"></script>
     </body>
 </html>
